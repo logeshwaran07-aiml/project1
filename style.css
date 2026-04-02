@@ -1,0 +1,935 @@
+.desktop {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1554px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 186px;
+  left: 13px;
+  width: 577px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 190px;
+  left: 580px;
+  width: 253px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #1f45ff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .p {
+  position: absolute;
+  top: 595px;
+  left: 28px;
+  width: 675px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 599px;
+  left: 627px;
+  width: 253px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #1f45ff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .download-removebg {
+  position: absolute;
+  top: 0;
+  left: 32px;
+  width: 173px;
+  height: 151px;
+  aspect-ratio: 1.06;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 49px;
+  left: 224px;
+  width: 19px;
+  height: 21px;
+  aspect-ratio: 0.93;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 51px;
+  left: 243px;
+  width: 143px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group {
+  position: absolute;
+  top: 42px;
+  left: 354px;
+  width: 731px;
+  height: 42px;
+  display: flex;
+}
+
+.desktop .rectangle {
+  width: 60px;
+  height: 42px;
+  background-color: #d9d9d9;
+}
+
+.desktop .rectangle-2 {
+  width: 605px;
+  height: 42px;
+  background-color: #fff8f8;
+}
+
+.desktop .rectangle-3 {
+  width: 66px;
+  height: 42px;
+  background-color: #dcd855;
+}
+
+.desktop .download-removebg-2 {
+  position: absolute;
+  top: 27px;
+  left: 1016px;
+  width: 72px;
+  height: 72px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .download-removebg-3 {
+  top: 47px;
+  left: 384px;
+  width: 27px;
+  height: 27px;
+  position: absolute;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 50px;
+  left: 364px;
+  width: 22px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .download-removebg-4 {
+  position: absolute;
+  top: 59px;
+  left: 1092px;
+  width: 28px;
+  height: 25px;
+  aspect-ratio: 1.12;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 61px;
+  left: 1120px;
+  width: 28px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 44px;
+  left: 1175px;
+  width: 125px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .download-removebg-5 {
+  top: 63px;
+  left: 1144px;
+  width: 19px;
+  height: 19px;
+  position: absolute;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .accounts-lists {
+  position: absolute;
+  top: 66px;
+  left: 1175px;
+  width: 168px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 45px;
+  left: 1367px;
+  width: 119px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .download-removebg-6 {
+  top: 67px;
+  left: 1329px;
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .orders {
+  position: absolute;
+  top: 64px;
+  left: 1367px;
+  width: 155px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .download-removebg-7 {
+  position: absolute;
+  top: 34px;
+  left: 1473px;
+  width: 81px;
+  height: 65px;
+  aspect-ratio: 1.25;
+  object-fit: cover;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: 99px;
+  left: 0;
+  width: 1554px;
+  height: 58px;
+}
+
+.desktop .line {
+  top: 115px;
+  left: 28px;
+  width: 28px;
+  height: 1px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-2 {
+  top: 127px;
+  left: 28px;
+  width: 28px;
+  height: 1px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-3 {
+  top: 140px;
+  left: 28px;
+  width: 30px;
+  height: 1px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  top: 112px;
+  left: 66px;
+  width: 43px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  top: 112px;
+  left: 119px;
+  width: 240px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 112px;
+  left: 256px;
+  width: 81px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 112px;
+  left: 315px;
+  width: 257px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 112px;
+  left: 461px;
+  width: 179px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 112px;
+  left: 569px;
+  width: 307px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 112px;
+  left: 742px;
+  width: 211px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  top: 112px;
+  left: 969px;
+  width: 175px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 110px;
+  left: 1205px;
+  width: 371px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-17 {
+  position: absolute;
+  top: 45px;
+  left: 437px;
+  width: 405px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .amazon-pay-logo {
+  position: absolute;
+  top: 107px;
+  left: 1456px;
+  width: 43px;
+  height: 43px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .screenshot {
+  position: absolute;
+  top: 667px;
+  left: 25px;
+  width: 218px;
+  height: 219px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .screenshot-2 {
+  position: absolute;
+  top: 666px;
+  left: 337px;
+  width: 178px;
+  height: 229px;
+  aspect-ratio: 0.78;
+  object-fit: cover;
+}
+
+.desktop .screenshot-3 {
+  position: absolute;
+  top: 680px;
+  left: 613px;
+  width: 220px;
+  height: 215px;
+  aspect-ratio: 1.02;
+  object-fit: cover;
+}
+
+.desktop .screenshot-4 {
+  position: absolute;
+  top: 659px;
+  left: 900px;
+  width: 338px;
+  height: 227px;
+  aspect-ratio: 1.49;
+  object-fit: cover;
+}
+
+.desktop .screenshot-5 {
+  position: absolute;
+  top: 701px;
+  left: 1258px;
+  width: 286px;
+  height: 194px;
+  aspect-ratio: 1.48;
+  object-fit: cover;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  top: 528px;
+  left: 0;
+  width: 1554px;
+  height: 44px;
+  background-color: #d9d9d9;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  top: 950px;
+  left: 0;
+  width: 1554px;
+  height: 49px;
+  background-color: #d9d9d9;
+}
+
+.desktop .screenshot-6 {
+  position: absolute;
+  top: 278px;
+  left: 56px;
+  width: 277px;
+  height: 197px;
+  aspect-ratio: 1.41;
+  object-fit: cover;
+}
+
+.desktop .screenshot-7 {
+  position: absolute;
+  top: 290px;
+  left: 421px;
+  width: 275px;
+  height: 185px;
+  aspect-ratio: 1.49;
+  object-fit: cover;
+}
+
+.desktop .screenshot-8 {
+  position: absolute;
+  top: 268px;
+  left: 811px;
+  width: 284px;
+  height: 207px;
+  aspect-ratio: 1.37;
+  object-fit: cover;
+}
+
+.desktop .screenshot-9 {
+  position: absolute;
+  top: 278px;
+  left: 1194px;
+  width: 279px;
+  height: 183px;
+  aspect-ratio: 1.52;
+  object-fit: cover;
+}
+
+.desktop .line-4 {
+  top: 261px;
+  left: 40px;
+  width: 1px;
+  height: 219px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-5 {
+  top: 480px;
+  left: 40px;
+  width: 1474px;
+  height: 2px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-6 {
+  top: 261px;
+  left: 1513px;
+  width: 1px;
+  height: 220px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-7 {
+  top: 655px;
+  left: 1258px;
+  position: absolute;
+  width: 1px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.desktop .line-8 {
+  top: 260px;
+  left: 40px;
+  width: 1474px;
+  height: 1px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-9 {
+  top: 655px;
+  left: 861px;
+  position: absolute;
+  width: 1px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.desktop .line-10 {
+  top: 666px;
+  left: 568px;
+  position: absolute;
+  width: 1px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.desktop .line-11 {
+  top: 666px;
+  left: 301px;
+  position: absolute;
+  width: 1px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-18 {
+  top: 490px;
+  left: 82px;
+  width: 123px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-19 {
+  top: 489px;
+  left: 227px;
+  width: 45px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-20 {
+  top: 492px;
+  left: 438px;
+  width: 134px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-21 {
+  top: 492px;
+  left: 586px;
+  width: 54px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-22 {
+  top: 492px;
+  left: 843px;
+  width: 136px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-23 {
+  top: 492px;
+  left: 984px;
+  width: 38px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-24 {
+  top: 489px;
+  left: 1238px;
+  width: 131px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-25 {
+  position: absolute;
+  top: 489px;
+  left: 1378px;
+  width: 26px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .star {
+  top: 490px;
+  left: 1397px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .star-2 {
+  top: 493px;
+  left: 1024px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .star-3 {
+  top: 493px;
+  left: 628px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .star-4 {
+  top: 490px;
+  left: 265px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .text-wrapper-26 {
+  top: 902px;
+  left: 1319px;
+  width: 77px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-27 {
+  top: 902px;
+  left: 982px;
+  width: 111px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-28 {
+  top: 902px;
+  left: 645px;
+  width: 92px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-29 {
+  top: 902px;
+  left: 358px;
+  width: 96px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-30 {
+  top: 902px;
+  left: 67px;
+  width: 98px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-31 {
+  top: 902px;
+  left: 175px;
+  width: 36px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .star-5 {
+  top: 902px;
+  left: 213px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .star-6 {
+  top: 902px;
+  left: 507px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .text-wrapper-32 {
+  top: 902px;
+  left: 465px;
+  width: 40px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-33 {
+  top: 902px;
+  left: 742px;
+  width: 36px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .star-7 {
+  top: 902px;
+  left: 782px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .star-8 {
+  top: 902px;
+  left: 1149px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
+
+.desktop .text-wrapper-34 {
+  top: 902px;
+  left: 1106px;
+  width: 57px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-35 {
+  top: 902px;
+  left: 1409px;
+  width: 39px;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .star-9 {
+  top: 902px;
+  left: 1444px;
+  position: absolute;
+  width: 29px;
+  height: 24px;
+}
